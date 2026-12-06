@@ -1,4 +1,7 @@
-const getTheTitles = function() {
+const getTheTitles = function(arr) {
+
+    const sol = arr.map(item=>`${item.title}`);
+    return sol;
 
 };
 
